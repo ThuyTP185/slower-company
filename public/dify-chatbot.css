@@ -1,0 +1,9 @@
+#dify-chatbot-bubble-button {
+  background-color: #1c64f2 !important;
+}
+
+#dify-chatbot-bubble-window {
+  width: min(24rem, calc(100vw - 2rem)) !important;
+  height: min(40rem, calc(100vh - 7rem)) !important;
+  height: min(40rem, calc(100dvh - 7rem)) !important;
+}

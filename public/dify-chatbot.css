@@ -3,6 +3,8 @@
 }
 
 #dify-chatbot-bubble-window {
+  position: fixed !important;
+  inset: auto 1rem 5rem auto !important;
   width: min(24rem, calc(100vw - 2rem)) !important;
   height: min(40rem, calc(100vh - 7rem)) !important;
   height: min(40rem, calc(100dvh - 7rem)) !important;
